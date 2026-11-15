@@ -12,7 +12,7 @@ defmodule Persistencia do
   use GenServer
   require Logger
 
-  # ========== API del cliente ==========
+  #  API del cliente 
 
   def start_link(_opts \\ []) do
     GenServer.start_link(__MODULE__, :ok, name: __MODULE__)
